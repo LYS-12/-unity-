@@ -1,0 +1,14 @@
+D:\UnityStudy\CSharp_study\study\Csharp入门实践教程\小游戏\bin\Debug\net8.0\小游戏.exe
+D:\UnityStudy\CSharp_study\study\Csharp入门实践教程\小游戏\bin\Debug\net8.0\小游戏.deps.json
+D:\UnityStudy\CSharp_study\study\Csharp入门实践教程\小游戏\bin\Debug\net8.0\小游戏.runtimeconfig.json
+D:\UnityStudy\CSharp_study\study\Csharp入门实践教程\小游戏\bin\Debug\net8.0\小游戏.dll
+D:\UnityStudy\CSharp_study\study\Csharp入门实践教程\小游戏\bin\Debug\net8.0\小游戏.pdb
+D:\UnityStudy\CSharp_study\study\Csharp入门实践教程\小游戏\obj\Debug\net8.0\小游戏.GeneratedMSBuildEditorConfig.editorconfig
+D:\UnityStudy\CSharp_study\study\Csharp入门实践教程\小游戏\obj\Debug\net8.0\小游戏.AssemblyInfoInputs.cache
+D:\UnityStudy\CSharp_study\study\Csharp入门实践教程\小游戏\obj\Debug\net8.0\小游戏.AssemblyInfo.cs
+D:\UnityStudy\CSharp_study\study\Csharp入门实践教程\小游戏\obj\Debug\net8.0\小游戏.csproj.CoreCompileInputs.cache
+D:\UnityStudy\CSharp_study\study\Csharp入门实践教程\小游戏\obj\Debug\net8.0\小游戏.dll
+D:\UnityStudy\CSharp_study\study\Csharp入门实践教程\小游戏\obj\Debug\net8.0\refint\小游戏.dll
+D:\UnityStudy\CSharp_study\study\Csharp入门实践教程\小游戏\obj\Debug\net8.0\小游戏.pdb
+D:\UnityStudy\CSharp_study\study\Csharp入门实践教程\小游戏\obj\Debug\net8.0\小游戏.genruntimeconfig.cache
+D:\UnityStudy\CSharp_study\study\Csharp入门实践教程\小游戏\obj\Debug\net8.0\ref\小游戏.dll
